@@ -13,7 +13,7 @@ https://tenapi.cn/v2/qzone
 ## 请求示例
 
 ``` bash
-curl https://tenapi.cn/v2/qzone -X POST -d 'qq=123456'
+curl https://tenapi.cn/v2/qzone -X POST -d 'qq=1274127879'
 ```
 
 ## 请求参数
@@ -29,10 +29,10 @@ curl https://tenapi.cn/v2/qzone -X POST -d 'qq=123456'
   "code": 200,
   "msg": "success",
   "data": {
-    "qq": "123456",
+    "qq": "1274127879",
     "name": "腾讯视频",
     "img": "https://q1.qlogo.cn/g?b=qq&k=ib0ts0Uexd5Rcic68bVuREwg&kti=Y7bM6AAAAAI&s=140",
-    "mail": "123456@qq.com"
+    "mail": "1274127879@qq.com"
   }
 }
 ```
